@@ -1,0 +1,308 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+
+:root {
+  --font-default: "Open Sans", Helvetica, Arial, sans-serif;
+  /* font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; */
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+*,
+::after,
+::before,
+::backdrop {
+  box-sizing: border-box;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+* {
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  background-color: #78c1f3;
+  margin: 0;
+  padding: 0;
+  color: #213547;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-default);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+
+
+#root {
+  background-color: #78c1f3;
+  max-width: 100%;
+  padding: 0px;
+}
+
+.mainDiv {
+  background-color: #78c1f3;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 15px;
+}
+
+.mainDiv h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.todo-container {
+  background-color: #fff;
+  width: 450px;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.todo-container h1 {
+  font-size: 40px;
+  color: #000;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.todo-container h2 {
+  font-size: 26px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.todo-container .todoInput {
+  /* display: flex; */
+  position: relative;
+}
+
+.todo-container .todoInput input {
+  width: 100%;
+  height: 48px;
+  background-color: #eaeff0;
+  border-radius: 30px;
+  padding: 8px 120px 8px 20px;
+}
+
+.todoInput .todo-btn {
+  font-weight: 600;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-color: lightskyblue;
+  border-radius: 30px;
+  height: 48px;
+}
+
+.itemsList {
+  padding: 30px 0px 15px 0px;
+}
+
+.itemsList li {
+  background-color: #eceef0;
+  padding: 6px 6px 6px 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  position: relative;
+}
+
+.itemsList li:first-child::before {
+  content: "";
+  position: absolute;
+  top: -18px;
+  left: 0;
+  display: block;
+  background-color: #eaeff0;
+  width: 100%;
+  height: 4px;
+}
+
+.itemsList li:not(:first-child) {
+  margin-top: 15px;
+}
+
+.itemsList li span:first-child {
+  display: flex;
+  align-items: center;
+}
+
+.itemsList li span:last-child {
+  display: flex;
+}
+
+.itemsList li span:last-child button:not(:first-child) {
+  margin-left: 10px;
+}
+
+.itemsList li input[type="checkbox"] {
+  width: 24px;
+}
+
+.itemsList li button {
+  width: 40px;
+  height: 40px;
+  border-radius: 30px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.itemsList li button svg {
+  font-size: 30px;
+}
+
+.itemsList li button.btn-check {
+  background-color: transparent;
+  color: green;
+}
+
+.itemsList li button.btn-delete {
+  background-color: transparent;
+  color: red;
+}
+
+section button.clearBtn {
+  background-color: #f44336;
+  color: white;
+}
+
+.checked {
+  /* Nonte line thikness apply on mozila and safari, not working on chrom and ie */
+  /* text-decoration: line-through black solid 2px; */
+  text-decoration: line-through;
+}
+
+.unhecked {
+  text-decoration: none;
+}
